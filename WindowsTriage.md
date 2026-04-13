@@ -1,0 +1,37 @@
+## Collecting a triage from a Windows system with KAPE
+Triage images can be used to quickly assess the severity of the incident and prioritize the response effort. The process of creating a triage image typically involves using specialized tools to collect a subset of artefacts containing the highest yielding results per volume. For a Windows based host CPIRT selected the KAPE tool as it is highly customizable in collection target. On top of the targeted collection, it allows to run a set of tools on the machines bringing some decentralized processing power to the table. Kape can be run manually on each target host or deployed with a script from a central location depending on what software deployment tools are available during an incident. 
+
+![KAPE folder contents](https://raw.githubusercontent.com/CPIRT-Hub/Imaging_Guide/refs/heads/main/Resources/Images/KAPE_Folder_Contents.png)
+ 
+A typical Kape folder will look like the picture above and will contain: 
+- A Module folder containing custom tools to run decentralized scans. 
+- A Target folder containing the artefact collection settings.
+- A “_kape.cli” file. This is an optional file containing a command line argument set that will be read when the kape.exe file is executed. After a first execution it will be renamed as it will not be used twice. 
+- The actual executable to start the triage collection. 
+
+Running the triage collection is as easy as clicking the kape.exe file and running it as administrator. The file will then run with the prepared arguments set in the .cli file. Alternatively, one can launch the kape.exe file from an elevated command prompt (PowerShell or cmd.exe). If the .cli file is not available, the command can be added inline in the chosen elevated shell. 
+
+Let’s take a look at some of the possible command lines. The first is the command line that is used for a CPIRT_L triage. It is a passive collection script that will collect the artefacts specified in CPIRT_L and upload them to a specific Amazon S3 bucket as a zip file named triage. 
+```shell
+--tsource C: --tdest C:\CPIRT\%m%d --target !CPIRT_L --vss \
+--s3r S3-REGION --s3p spAmazonS3 --s3b S3-BUCKET-NAME \
+--s3k S3-UPLOAD-KEY-ID --s3s S3-UPLOAD-KEY --zip triage
+```
+A second command line is that for a smaller collection with a decentralised scanning component. These components are called modules. This active script will collect evidence, run modules<sup>[1](#footnote1)</sup> and upload the collected evidence with the output of the modules to an S3 bucket.  
+```shell
+--tsource C: --tdest C:\CPIRT\%m%d --target !CPIRT_XS --vss \
+--msource C: --mdest C:\CPIRT\%m%d --zm true --module chainsaw_A,hayabusa_L,hayabusa_M,hayabusa_Sigma,loki_yara \
+ --s3r S3-REGION --s3p spAmazonS3 --s3b S3-BUCKET-NAME --s3k S3-UPLOAD-KEY-ID --s3s S3-UPLOAD-KEY
+```
+A last example is an example on how to create a local passive collection and store it locally as a zip file in C:\CPIRT folder. 
+```shell
+--tsource C: --tdest C:\CPIRT\%m%d --target !CPIRT_L --vss --zip triage
+```
+
+If anything like the first two commands is used there is no need to upload files afterwards to CPIRT as the data will already be uploaded to the relevant bucket. If a local collection has been done as a system might be isolated or air gapped the zip file needs to be transported to an engineering station and uploaded manually afterwards.
+
+### KAPE Custom Packages
+* [CPIRT_L](https://github.com/CPIRT-Hub/KAPE/blob/main/KAPE%20CPIRT%20-%20Server%20L.zip)
+* [CPIRT_XS](https://github.com/CPIRT-Hub/KAPE/blob/main/KAPE%20CPIRT%20-%20Server%20XS.zip)
+
+<sup><a name="footnote1">1</a></sup>: The modules here are a tree sigma scans and a yara scan.
