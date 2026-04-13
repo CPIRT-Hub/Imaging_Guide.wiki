@@ -1,3 +1,4 @@
+## VMWare Files
 A VMware-based virtual machine is also made up of several files that are stored on a datastore, which is a storage location accessible to the ESXi host or vCenter Server. These files work together to create and run the virtual machine:
 1.	Virtual Machine Configuration File (.vmx): This file contains the configuration settings for the virtual machine, such as the virtual hardware configuration, guest operating system type, and virtual machine name.
 2.	Virtual Disk File (.vmdk): This file contains the virtual hard drive of the virtual machine. It stores the operating system, applications, and user data that are installed on the virtual machine. The virtual disk file can be stored in different formats, such as thin provisioned or thick provisioned.
