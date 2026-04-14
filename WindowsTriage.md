@@ -10,7 +10,7 @@ Download the tool for a [server and a minimal collection](https://github.com/CPI
 These instructions are also in the ZIP file you just downloaded.
     1. ⚠️Note: you may be provided with a custom __kape.cli_ file and/or the commandline to execute if you still have internet access from the machine so the results are uploaded automatically.
 4. The resulting ZIP should be in a folder reflecting the Hostname as a subdirectory of C:\CPIRT
-5. Upload the directories in C:\CPIRT if not done automatically
+5. [Upload](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/Upload) the directories in C:\CPIRT if not done automatically
 
 ***
 
