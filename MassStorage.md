@@ -9,4 +9,6 @@ An example of a prepared external drive, prepared with software<sup>[1](#footnot
 
 ![prepared external drive](https://raw.githubusercontent.com/CPIRT-Hub/Imaging_Guide/refs/heads/main/Resources/Images/Prepared_Drive.png)
 
+***
+
 <a name="footnote1">1</a>: For Windows based systems
