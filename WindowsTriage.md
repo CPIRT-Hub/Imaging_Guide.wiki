@@ -30,7 +30,7 @@ A last example is an example on how to create a local passive collection and sto
 --tsource C: --tdest C:\CPIRT\%m%d --target !CPIRT_L --vss --zip triage
 ```
 
-You may want to refer to the page _[Uploading the collected files to the provisioned S3 bucket with WinSCP](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadWinSCPtoS3)_ and/or _[Uploading the collected files to the provisioned S3 bucket with FileZilla Pro](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadFZProtoS3)_ to manually upload the resulting files from another machine.
+You may want to refer to the page _[Uploading the collected files to the provisioned S3 bucket with WinSCP](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadWinSCPtoS3)_, _[Uploading the collected files to the provisioned S3 bucket with FileZilla Pro](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadFZProtoS3)_ or * [Uploading the collected files to the provisioned S3 bucket with AWS CLI](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadAWSCLItoS3) to manually upload the resulting files from another machine.
 
 If anything like the first two commands is used there is no need to upload files afterwards to CPIRT as the data will already be uploaded to the relevant bucket. If a local collection has been done as a system might be isolated or air gapped the zip file needs to be transported to an engineering station and uploaded manually afterwards.
 
