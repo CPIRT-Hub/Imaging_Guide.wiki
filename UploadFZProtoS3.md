@@ -1,5 +1,5 @@
-## Uploading the collected files to the provisioned S3 bucket with [FileZilla Pro](https://filezillapro.com/filezilla-pro/)
-You'll need FileZilla Pro and install it on your machine. Start FileZilla Pro and start a new session.
+## Uploading the collected files to the provisioned S3 bucket with FileZilla Pro
+You'll need [FileZilla Pro](https://filezillapro.com/filezilla-pro/) and install it on your machine. Start FileZilla Pro and start a new session.
 Read carefully through the settings details below. The elements have been labelled in the image below.
 
 ![uploading to S3 with FileZilla Pro](https://raw.githubusercontent.com/CPIRT-Hub/Imaging_Guide/refs/heads/main/Resources/Images/UploadS3_FZPro.png)
