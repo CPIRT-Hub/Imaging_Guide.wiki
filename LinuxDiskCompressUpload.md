@@ -15,3 +15,4 @@ Doing this each time you have created a disk image saves space on your external 
 Please refer to below pages for uploading instructions
 * [WinSCP to S3](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadWinSCPtoS3)
 * [FileZilla Pro to S3](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadFZProtoS3)
+* [AWS CLI to S3](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadAWSCLItoS3)
