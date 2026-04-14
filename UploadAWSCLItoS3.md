@@ -28,3 +28,9 @@ An example would be _aws s3 cp /CPIRT/KAPECOLLECTION s3://cpirt-ticket-1235007-b
 * Doublecheck the information provided by CPIRT
 * Ensure you have used the derived name for the region so it does not include _s3._ nor _.amazonaws.com_
 * Ensure you have used the correct bucket _Remote directory/Default remote Directory_ in your command after s3://
+
+**I cannot download nor rename folder/files**
+* This is a limitation imposed on the set of credentials provided to you. CPIRT provided you either a different key pair so you can download, or CPIRT provided you another means to download securely
+
+**Is CPIRT automatically notified of new uploads**
+* No, CPIRT is not, so please, do inform them if an upload finished
