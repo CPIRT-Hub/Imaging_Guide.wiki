@@ -10,5 +10,5 @@ Kape is designed to be highly customizable, allowing investigators to tailor the
 ### Download
 [KAPE Package](https://s3.amazonaws.com/cyb-us-prd-kape/kape.zip)
 
-Instructions
+### Instructions
 [Practical instructions to collect a Windows triage with KAPE](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/WindowsTriage)
