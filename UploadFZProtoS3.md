@@ -1,5 +1,6 @@
 ## Uploading the collected files to the provisioned S3 bucket with FileZilla Pro
-You'll need [FileZilla Pro](https://filezillapro.com/filezilla-pro/) and install it on your machine. Start FileZilla Pro and start a new session.
+You'll need [FileZilla Pro](https://filezillapro.com/filezilla-pro/) and install it on your machine. Start FileZilla Pro and start a new site via the site manager. Name the new site.
+
 Read carefully through the settings details below. The elements have been labelled in the image below.
 
 ![uploading to S3 with FileZilla Pro](https://raw.githubusercontent.com/CPIRT-Hub/Imaging_Guide/refs/heads/main/Resources/Images/UploadS3_FZPro.png)
@@ -26,6 +27,9 @@ Read carefully through the settings details below. The elements have been labell
 * Press OK and Login
 
 ### Troubleshooting
+**Why can't I use the free FileZilla**
+* The free version of FileZilla does not support the S3 protocol. You may want to consider [WinSP](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadWinSCPtoS3)
+
 **I cannot connect to the bucket**
 * Doublecheck the information provided by CPIRT
 * Ensure you have the prepending '/' in the _Remote Directory/Default_ remote Directory field
