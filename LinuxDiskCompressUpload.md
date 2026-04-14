@@ -10,3 +10,8 @@ cd /mnt/external/
 tar -czf disk_images.tar.gz *.dd
 ```
 Doing this each time you have created a disk image saves space on your external medium. The commands are, however, geared towards doing it once you have created the initial disk images.
+
+### Uploading
+Please refer to below pages for uploading instructions
+* [WinSCP to S3](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadWinSCPtoS3)
+* [FileZilla Pro to S3](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadFZProtoS3)
