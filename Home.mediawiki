@@ -53,4 +53,5 @@
 ## [https://github.com/CPIRT-Hub/Imaging_Guide/wiki/LinuxNoAccess No Access]
 
 # Uploading
-## [https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadS3 S3]
+## [https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadWinSCPtoS3 WinSCP to S3]
+## [https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadFZProtoS3 FileZilla Pro to S3]
