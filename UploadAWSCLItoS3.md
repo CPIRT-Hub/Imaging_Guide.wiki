@@ -21,7 +21,7 @@ Commence the upload, ensure you use the correct bucket and add the folder name o
 ```bash
 aws s3 cp /[folder_name] s3://[Remote directory/Default remote Directory (6)]/Uploads/[folder_name]/ --recursive
 ```
-An example would be _aws s3 cp /CPIRT/KAPECOLLECTION s3://cpirt-ticket-1235007-bucket-prod/Upload/KAPECOLLECTION/ --recursive
+An example would be _aws s3 cp /CPIRT/KAPECOLLECTION s3://cpirt-ticket-1235007-bucket-prod/Upload/KAPECOLLECTION/ --recursive_
 
 ### Troubleshooting
 **I cannot connect to the bucket**
