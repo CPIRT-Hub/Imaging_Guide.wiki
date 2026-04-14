@@ -2,7 +2,7 @@
 
 ### Procedural steps
 1. Download the tool for a [regular device](https://github.com/CPIRT-hub/KAPE/raw/refs/heads/main/KAPE%20CPIRT%20-%20Standard.zip)  
-Download the tool for a [server and an extensive collection](https://github.com/CPIRT-Hub/KAPE/blob/main/KAPE%20CPIRT%20-%20Server%20L.zip)  
+Download the tool for a [server and an extensive collection](https://github.com/CPIRT-Hub/KAPE/raw/refs/heads/main/KAPE%20CPIRT%20-%20Server%20L.zip)  
 Download the tool for a [server and a minimal collection](https://github.com/CPIRT-Hub/KAPE/blob/main/KAPE%20CPIRT%20-%20Server%20XS.zip)
 
 2. Drop the ZIP file onto the machine and decompress the ZIP
