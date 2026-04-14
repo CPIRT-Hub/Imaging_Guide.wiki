@@ -7,5 +7,5 @@ To work with snapshots of a machine, which provide point-in-time variations of t
 
 ### Uploading
 Please refer to below pages for uploading instructions
-* [https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadWinSCPtoS3 WinSCP to S3]
-* [https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadFZProtoS3 FileZilla Pro to S3]
+* [WinSCP to S3](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadWinSCPtoS3)
+* [FileZilla Pro to S3]([https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadFZProtoS3)
