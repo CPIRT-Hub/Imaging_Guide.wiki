@@ -1,4 +1,4 @@
-Below are the reference pages to create relevant snapshots collections from a Hyper-V machine
+Below are the reference pages to create relevant snapshots from a Hyper-V machine
 
 ### Create the snapshots
 * [Creating a Snapshot](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/CreatingSnapshotHyper-V)
