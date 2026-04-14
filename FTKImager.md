@@ -6,4 +6,4 @@ FTK Imager allows users to create forensic images of digital storage devices and
 FTK Imager supports a wide range of file systems, including NTFS, FAT, exFAT, HFS+, and EXT2/3/4. It also supports a variety of file formats, including forensic image formats such as EnCase and DD, as well as raw image formats.
 
 ### Download
-[Portable FTK Imager Package](https://github.com/CPIRT-Hub/Imaging_Guide/releases/download/Public/FTK.Imager.zip)
+[Portable FTK Imager Package](https://github.com/CPIRT-Hub/Imaging_Guide/releases/download/latest/FTK.Imager.zip)
