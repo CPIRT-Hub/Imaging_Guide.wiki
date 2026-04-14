@@ -11,7 +11,9 @@ A typical Kape folder will look like the picture above and will contain:
 
 Running the triage collection is as easy as clicking the kape.exe file and running it as administrator. The file will then run with the prepared arguments set in the .cli file. Alternatively, one can launch the kape.exe file from an elevated command prompt (PowerShell or cmd.exe). If the .cli file is not available, the command can be added inline in the chosen elevated shell. 
 
-Let’s take a look at some of the possible command lines. The first is the command line that is used for a CPIRT_L triage. It is a passive collection script that will collect the artefacts specified in CPIRT_L and upload them to a specific Amazon S3 bucket as a zip file named triage. 
+Let’s take a look at some of the possible command lines.
+
+The first is the command line that is used for a CPIRT_L triage. It is a passive collection script that will collect the artefacts specified in CPIRT_L and upload them to a specific Amazon S3 bucket as a zip file named triage, and requires an active internet connection from that machine.
 ```shell
 --tsource C: --tdest C:\CPIRT\%m%d --target !CPIRT_L --vss \
 --s3r S3-REGION --s3p spAmazonS3 --s3b S3-BUCKET-NAME \
@@ -23,10 +25,12 @@ A second command line is that for a smaller collection with a decentralised scan
 --msource C: --mdest C:\CPIRT\%m%d --zm true --module chainsaw_A,hayabusa_L,hayabusa_M,hayabusa_Sigma,loki_yara \
  --s3r S3-REGION --s3p spAmazonS3 --s3b S3-BUCKET-NAME --s3k S3-UPLOAD-KEY-ID --s3s S3-UPLOAD-KEY
 ```
-A last example is an example on how to create a local passive collection and store it locally as a zip file in C:\CPIRT folder. 
+A last example is an example on how to create a local passive collection and store it locally as a zip file in C:\CPIRT folder, which requires manualy upload to an S3 bucket. 
 ```shell
 --tsource C: --tdest C:\CPIRT\%m%d --target !CPIRT_L --vss --zip triage
 ```
+
+You may want to refer to the page _[Uploading the collected files to the provisioned S3 bucket with WinSCP](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadWinSCPtoS3)_ and/or _[Uploading the collected files to the provisioned S3 bucket with FileZilla Pro](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadFZProtoS3)_ to manually upload the resulting files from another machine.
 
 If anything like the first two commands is used there is no need to upload files afterwards to CPIRT as the data will already be uploaded to the relevant bucket. If a local collection has been done as a system might be isolated or air gapped the zip file needs to be transported to an engineering station and uploaded manually afterwards.
 
