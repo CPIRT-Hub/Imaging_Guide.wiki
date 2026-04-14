@@ -7,3 +7,6 @@ FTK Imager supports a wide range of file systems, including NTFS, FAT, exFAT, HF
 
 ### Download
 [Portable FTK Imager Package](https://github.com/CPIRT-Hub/Imaging_Guide/releases/download/latest/FTK.Imager.zip)
+
+### Instructions
+[Practical instructions to capture Windows Disk with FTK Imager](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/WindowsDisk)
