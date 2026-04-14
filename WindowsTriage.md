@@ -11,6 +11,7 @@ Download the tool for a [server and a minimal collection](https://github.com/CPI
 4. The resulting ZIP should be in a folder reflecting the Hostname as a subdirectory of C:\CPIRT
 5. Upload the directories in C:\CPIRT if not done automatically
 
+***
 
 Triage images can be used to quickly assess the severity of the incident and prioritize the response effort. The process of creating a triage image typically involves using specialized tools to collect a subset of artefacts containing the highest yielding results per volume. For a Windows based host CPIRT selected the KAPE tool as it is highly customizable in collection target. On top of the targeted collection, it allows to run a set of tools on the machines bringing some decentralized processing power to the table. Kape can be run manually on each target host or deployed with a script from a central location depending on what software deployment tools are available during an incident. 
 
