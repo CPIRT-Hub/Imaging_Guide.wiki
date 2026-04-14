@@ -16,4 +16,6 @@ If the command returns LUKS header information → the disk is encrypted.
 
 If the disk shows normal filesystems (ext4, xfs, etc.) and no crypto_LUKS entries → proceed with full disk imaging.
 
+***
+
 <sup><a name="footnote1">1</a></sup>: ```sudo apt install cryptsetup```
