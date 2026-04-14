@@ -28,7 +28,7 @@ Read carefully through the settings details below. The elements have been labell
 
 ### Troubleshooting
 **Why can't I use the free FileZilla**
-* The free version of FileZilla does not support the S3 protocol. You may want to consider [WinSP](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadWinSCPtoS3)
+* The free version of FileZilla does not support the S3 protocol. You may want to consider [WinSP](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadWinSCPtoS3) for a Windows client
 
 **I cannot connect to the bucket**
 * Doublecheck the information provided by CPIRT
