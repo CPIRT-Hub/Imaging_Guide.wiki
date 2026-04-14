@@ -1,4 +1,4 @@
-Below are the reference pages to create relevant images/snapshots/triage collections from a VMWare Virtual Machine
+Below are the reference pages to create relevant snapshots from a VMWare Virtual Machine
 
 ### Create the snapshots
 * [Creating a Snapshot](https://github.com/CPIRT-Hub/Imaging_Guide/wiki/CreatingSnapshotVMWare)
