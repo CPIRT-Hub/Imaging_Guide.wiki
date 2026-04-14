@@ -9,7 +9,7 @@ A typical Kape folder will look like the picture above and will contain:
 - A “_kape.cli” file. This is an optional file containing a command line argument set that will be read when the kape.exe file is executed. After a first execution it will be renamed as it will not be used twice. 
 - The actual executable to start the triage collection. 
 
-Running the triage collection is as easy as clicking the kape.exe file and running it as administrator. The file will then run with the prepared arguments set in the .cli file. Alternatively, one can launch the kape.exe file from an elevated command prompt (PowerShell or cmd.exe). If the .cli file is not available, the command can be added inline in the chosen elevated shell. 
+The file will then run with the prepared arguments set in the .cli file. Alternatively, one can launch the kape.exe file from an elevated PowerShell terminal (PowerShell or command line)<sup>[1](#footnote1)</sup>. Alternatively, one can run the triage collection by right-clicking the kape.exe file and running it as administrator<sup>[1](#footnote1)</sup>. If the .cli file is not available, the arguments can be added inline in the chosen elevated shell. 
 
 Let’s take a look at some of the possible command lines.
 
@@ -19,13 +19,13 @@ The first is the command line that is used for a CPIRT_L triage. It is a passive
 --s3r S3-REGION --s3p spAmazonS3 --s3b S3-BUCKET-NAME \
 --s3k S3-UPLOAD-KEY-ID --s3s S3-UPLOAD-KEY --zip triage
 ```
-A second command line is that for a smaller collection with a decentralised scanning component. These components are called modules. This active script will collect evidence, run modules<sup>[1](#footnote1)</sup> and upload the collected evidence with the output of the modules to an S3 bucket.  
+A second command line is that for a smaller collection with a decentralised scanning component. These components are called modules. This active script will collect evidence, run modules<sup>[2](#footnote2)</sup> and upload the collected evidence with the output of the modules to an S3 bucket.  
 ```shell
 --tsource C: --tdest C:\CPIRT\%m%d --target !CPIRT_XS --vss \
 --msource C: --mdest C:\CPIRT\%m%d --zm true --module chainsaw_A,hayabusa_L,hayabusa_M,hayabusa_Sigma,loki_yara \
  --s3r S3-REGION --s3p spAmazonS3 --s3b S3-BUCKET-NAME --s3k S3-UPLOAD-KEY-ID --s3s S3-UPLOAD-KEY
 ```
-A last example is an example on how to create a local passive collection and store it locally as a zip file in C:\CPIRT folder, which requires manualy upload to an S3 bucket. 
+A last example is an example on how to create a local passive collection and store it locally as a zip file in C:\CPIRT folder, which requires manually upload to an S3 bucket. 
 ```shell
 --tsource C: --tdest C:\CPIRT\%m%d --target !CPIRT_L --vss --zip triage
 ```
@@ -38,4 +38,5 @@ If anything like the first two commands is used there is no need to upload files
 * [CPIRT_L](https://github.com/CPIRT-Hub/KAPE/blob/main/KAPE%20CPIRT%20-%20Server%20L.zip)
 * [CPIRT_XS](https://github.com/CPIRT-Hub/KAPE/blob/main/KAPE%20CPIRT%20-%20Server%20XS.zip)
 
-<sup><a name="footnote1">1</a></sup>: The modules here are a tree sigma scans and a yara scan.
+<sup><a name="footnote1">1</a></sup>: The environment variable is not read properly in this case. When running the command line written out, replace the argument --zip $env:COMPUTERNAME with --zip %COMPUTERNAME% in case you use cmd
+<sup><a name="footnote2">2</a></sup>: The modules here are a tree sigma scans and a yara scan.
