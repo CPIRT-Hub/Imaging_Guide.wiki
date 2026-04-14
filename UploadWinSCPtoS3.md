@@ -1,5 +1,6 @@
 ## Uploading the collected files to the provisioned S3 bucket with WinSCP
-You'll need WinSCP and install it on your machine. Start WinSCP and start a new session.
+You'll need WinSCP and install it on your machine. Start WinSCP and start a new session via the login screen or clicking a new tab.
+
 Read carefully through the settings details below. The elements have been labelled in the image below.
 
 ![uploading to S3 with WinSCP](https://raw.githubusercontent.com/CPIRT-Hub/Imaging_Guide/refs/heads/main/Resources/Images/UploadS3_WinSCP.png)
