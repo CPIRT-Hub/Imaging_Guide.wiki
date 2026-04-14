@@ -39,4 +39,5 @@ If anything like the first two commands is used there is no need to upload files
 * [CPIRT_XS](https://github.com/CPIRT-Hub/KAPE/blob/main/KAPE%20CPIRT%20-%20Server%20XS.zip)
 
 <sup><a name="footnote1">1</a></sup>: The environment variable is not read properly in this case. When running the command line written out, replace the argument --zip $env:COMPUTERNAME with --zip %COMPUTERNAME% in case you use cmd
+
 <sup><a name="footnote2">2</a></sup>: The modules here are a tree sigma scans and a yara scan.
