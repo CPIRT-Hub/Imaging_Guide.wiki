@@ -51,3 +51,7 @@
 #### [https://github.com/CPIRT-Hub/Imaging_Guide/wiki/LinuxTriageDLCPrebuild DFIR Linux Collector Prebuild Package]
 #### [https://github.com/CPIRT-Hub/Imaging_Guide/wiki/LinuxTriageDLCRun Run DFIR Linux Collector]
 ## [https://github.com/CPIRT-Hub/Imaging_Guide/wiki/LinuxNoAccess No Access]
+
+# Uploading
+## [https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadWinSCPtoS3 WinSCP to S3]
+## [https://github.com/CPIRT-Hub/Imaging_Guide/wiki/UploadFZProtoS3 FileZilla Pro to S3]
