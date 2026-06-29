@@ -10,7 +10,7 @@ Read carefully through the settings details below. The elements have been labell
 * File Protocol/Protocol (1)
 
 ### Provided access information by CPIRT
-* Host name/Host (2) for example: s3.eu-west-2.amazonaws.com
+* Host name/Host (2) for example: eu-west-2.s3.amazonaws.com
 * Access Key ID (4)
 * Secret access key (5)
 * Remote directory/Default remote Directory (6) for example /cpirt-ticket-135007-bucket-prod
